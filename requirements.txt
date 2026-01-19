@@ -1,0 +1,4 @@
+kode
+streamlit
+pandas
+openpyx
